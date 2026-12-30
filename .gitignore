@@ -1,0 +1,11 @@
+# 临时会话交接文件（不提交）
+HANDOFF.md
+
+# 日志
+*.log
+
+# 操作系统与 IDE 生成物
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
